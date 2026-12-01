@@ -1,3 +1,17 @@
+## Ausführbefehle
+Folgende Befehle ausführen zum starten in der IDE
+```bash
+npm install
+npm run dev
+```
+Folgende Befehle ausführen zum erstellen einer Desktop-Anwendung
+```bash
+npm install
+npm run build
+```
+
+
+
 <p align='center'>
  <a href='https://freeshow.app/'>
   <img src='https://github.com/ChurchApps/FreeShow/assets/17619496/02ac9807-1f47-47fc-b895-b35f857c2b57' width=150 />
