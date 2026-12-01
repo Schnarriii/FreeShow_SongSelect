@@ -1,4 +1,4 @@
-## Ausführbefehle
+## Commands
 Folgende Befehle ausführen zum starten in der IDE
 ```bash
 npm install
